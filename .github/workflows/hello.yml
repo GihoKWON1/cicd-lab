@@ -1,9 +1,6 @@
 name: Hello Workflow
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
@@ -18,7 +15,6 @@ jobs:
       - name: Simulate failure
         run: |
           echo "Something went wrong"
-          exit 1
   report:
     needs: check
     runs-on: ubuntu-24.04
